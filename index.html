@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>HSL Color Matching &amp; CIEDE2000 Field Guide — Color Match Game</title>
+<meta name="description" content="Practical guide to matching fruit base colors using Hue, Saturation, and Lightness (HSL) sliders and CIEDE2000 perceptual color difference." />
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.68; max-width: 780px; margin: 40px auto; padding: 0 20px; color: #1c1917; background: #faf9f6; }
+  h1, h2 { letter-spacing: -0.025em; }
+  a { color: #c2410c; font-weight: 650; }
+  .card { background: #fff; border: 1px solid #e7e5e4; border-radius: 14px; padding: 20px; margin: 20px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+  th, td { border-bottom: 1px solid #e7e5e4; padding: 10px 8px; text-align: left; }
+  .dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; vertical-align: middle; margin-right: 6px; border: 1px solid rgba(0,0,0,0.15); }
+  .cta { display: inline-block; margin-top: 12px; padding: 10px 18px; border-radius: 999px; background: #1c1917; color: #fff; text-decoration: none; }
+</style>
+</head>
+<body>
+  <h1>HSL Color Matching &amp; CIEDE2000 Field Guide</h1>
+  <p>Matching natural fruit colors by eye—strawberry red, tangerine orange, pear green, muted blueberry, and deep plum—is one of the fastest ways to train your eye for <strong>Hue</strong>, <strong>Saturation</strong>, and <strong>Lightness (HSL)</strong>. You can practice all five fruits interactively in <a href="https://colormatchgame.net/">Color Match Game</a>.</p>
+
+  <div class="card">
+    <h2>Why Highlights Fool Your Eye</h2>
+    <p>Glossy fruit skin reflects white light on top and deepens into shadow along the edge. Comparing the flat base-color reference dot underneath each fruit isolates true pigment value from surface glare so CIEDE2000 compares apples to apples.</p>
+    <a class="cta" href="https://colormatchgame.net/">Play Color Match Game Free →</a>
+  </div>
+
+  <h2>Slider-by-Slider Fruit Cheat Sheet</h2>
+  <table>
+    <thead><tr><th>Fruit</th><th>Common Mistake</th><th>First Slider to Adjust</th></tr></thead>
+    <tbody>
+      <tr><td><span class="dot" style="background:#d92b3a"></span>Strawberry</td><td>Looks pink or coral</td><td>Lower <strong>Lightness</strong> first before shifting Hue</td></tr>
+      <tr><td><span class="dot" style="background:#f97316"></span>Orange</td><td>Drifts too yellow near green leaf</td><td>Shift <strong>Hue</strong> slightly toward red, then tune Lightness</td></tr>
+      <tr><td><span class="dot" style="background:#a3c639"></span>Pear</td><td>Looks neon lime</td><td>Pull <strong>Saturation</strong> down while holding Hue steady</td></tr>
+      <tr><td><span class="dot" style="background:#4b5d8a"></span>Blueberry</td><td>Looks electric royal blue</td><td>Reduce <strong>Saturation</strong> before darkening Lightness</td></tr>
+      <tr><td><span class="dot" style="background:#5b3256"></span>Plum</td><td>Looks almost black</td><td>Raise <strong>Lightness</strong> first so red/blue bias becomes visible</td></tr>
+    </tbody>
+  </table>
+
+  <h2>CIEDE2000 Star Thresholds</h2>
+  <p>In Classic mode on <a href="https://colormatchgame.net/">colormatchgame.net</a>, small Lightness shifts make a surprisingly big perceptual difference: ≥90% earns 1 star, ≥94% earns 2 stars, and ≥98% earns 3 stars. Once comfortable, test your recall in 3-Guess mode or race the 45-second clock.</p>
+</body>
+</html>
